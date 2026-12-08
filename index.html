@@ -1,442 +1,763 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>کیانوش احمدی | وکیل دادگستری</title>
-<meta name="description" content="کیانوش احمدی، وکیل دادگستری با شمارهٔ پروانه ۴۴۵۴۴. دانش‌آموختهٔ حقوق و دانشجوی کارشناسی ارشد تجارت بین‌الملل. راه‌های ارتباطی: تماس تلفنی، تلگرام، واتساپ و بله.">
-<meta name="theme-color" content="#141516">
-<meta name="color-scheme" content="light">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="fa_IR">
-<meta property="og:title" content="کیانوش احمدی | وکیل دادگستری">
-<meta property="og:description" content="وکیل دادگستری، شمارهٔ پروانه ۴۴۵۴۴. تماس تلفنی، تلگرام، واتساپ و بله.">
-<!-- بعد از افزودن عکس، این خط را فعال کنید:
-<meta property="og:image" content="https://kianoosh-ahmadi.manooch.workers.dev/photo.jpg">
--->
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23141516'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Tahoma,sans-serif' font-size='34' fill='%23F4F4F2'%3E%DA%A9%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#141516">
+  <meta name="color-scheme" content="light">
 
-<style>
-:root{
-  --ink:#141516;
-  --ink-raised:#1F2022;
-  --paper:#F4F4F2;
-  --on-ink-dim:#A6A7A5;
-  --on-paper-dim:#5C5D5B;
-  --rule-paper:rgba(20,21,22,.16);
-  --font:Vazirmatn,"Segoe UI",Tahoma,sans-serif;
+  <title>کیانوش احمدی | وکیل دادگستری</title>
+  <meta
+    name="description"
+    content="کیانوش احمدی، وکیل دادگستری با شمارهٔ پروانه ۴۴۵۴۴. دانش‌آموختهٔ حقوق و دانشجوی کارشناسی ارشد تجارت بین‌الملل. راه‌های ارتباطی: تماس تلفنی، تلگرام، واتساپ و بله."
+  >
 
-  /* اندازه‌های موبایل: صفحه‌های کوتاه */
-  --pad:1rem;
-  --pad-x:1.25rem;
-  --photo:5.5rem;
-  --name:1.875rem;
-  --title:.875rem;
-  --edu:.9375rem;
-  --row:.625rem;
-  --call:3.25rem;
-  --cell:2.875rem;
-  --gap:.5rem;
-  --split:1rem;
-}
+  <!-- Social sharing metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:title" content="کیانوش احمدی | وکیل دادگستری">
+  <meta property="og:description" content="وکیل دادگستری، شمارهٔ پروانه ۴۴۵۴۴. تماس تلفنی، تلگرام، واتساپ و بله.">
+  <meta property="og:image" content="https://kianoosh-ahmadi.manooch.workers.dev/photo.jpg">
+  <meta property="og:image:alt" content="پرترهٔ حرفه‌ای کیانوش احمدی">
 
-/* صفحه‌های متوسط */
-@media (min-height:650px){
-  :root{
-    --pad:1.5rem;
-    --pad-x:1.5rem;
-    --photo:6.5rem;
-    --name:2.125rem;
-    --title:.9375rem;
-    --row:.75rem;
-    --call:3.75rem;
-    --cell:3.125rem;
-    --gap:.75rem;
-    --split:1.25rem;
+  <link
+    rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23141516'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Tahoma,sans-serif' font-size='34' fill='%23F4F4F2'%3E%DA%A9%3C/text%3E%3C/svg%3E"
+  >
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css"
+  >
+
+  <style>
+    /* =========================================================
+       1. Design tokens
+       ========================================================= */
+    :root {
+      color-scheme: light;
+      --ink: #141516;
+      --ink-soft: #1b1c1e;
+      --paper: #f4f4f2;
+      --on-ink-dim: #a6a7a5;
+      --on-paper-dim: #5c5d5b;
+      --rule-paper: rgba(20, 21, 22, 0.16);
+      --font: "Vazirmatn", "Segoe UI", Tahoma, sans-serif;
+
+      /* Mobile-first dimensions */
+      --page-pad: 0.7rem;
+      --page-pad-x: clamp(0.75rem, 4vw, 1rem);
+      --photo-size: min(10rem, 36vw, 23dvh);
+      --name-size: clamp(1.05rem, 5.2vw, 1.45rem);
+      --title-size: 0.82rem;
+      --education-size: 0.86rem;
+      --fact-space: 0.38rem;
+      --call-height: 2.85rem;
+      --message-height: 2.4rem;
+      --content-gap: 0.42rem;
+      --section-gap: 0.6rem;
+
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+    }
+
+    /* =========================================================
+       2. Reset and accessibility
+       ========================================================= */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      min-width: 320px;
+      min-height: 100%;
+      background: var(--ink);
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-width: 320px;
+      min-height: 100vh;
+      min-height: 100dvh;
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: var(--font);
+      font-size: 1rem;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    a:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 3px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* =========================================================
+       3. Main layout
+       ========================================================= */
+    .page {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: auto minmax(0, 1fr);
+      min-height: 100vh;
+      min-height: 100dvh;
+      animation: page-enter 500ms ease-out both;
+    }
+
+    .face {
+      display: grid;
+      justify-items: center;
+      align-content: start;
+      min-width: 0;
+    }
+
+    .face__inner {
+      width: 100%;
+      max-width: 28rem;
+      min-width: 0;
+    }
+
+    /* Dark identity panel */
+    .face--dark {
+      padding:
+        max(var(--page-pad), env(safe-area-inset-top))
+        max(var(--page-pad-x), env(safe-area-inset-right))
+        var(--page-pad)
+        max(var(--page-pad-x), env(safe-area-inset-left));
+      color: var(--paper);
+      background: var(--ink);
+    }
+
+    .face--dark ::selection {
+      color: var(--ink);
+      background: var(--paper);
+    }
+
+    .face--dark .face__inner {
+      display: grid;
+      grid-template-columns: var(--photo-size) minmax(0, 1fr);
+      align-items: center;
+      column-gap: 0.75rem;
+    }
+
+    /* Light information panel */
+    .face--light {
+      padding:
+        0.65rem
+        max(var(--page-pad-x), env(safe-area-inset-right))
+        max(0.65rem, env(safe-area-inset-bottom))
+        max(var(--page-pad-x), env(safe-area-inset-left));
+      color: var(--ink);
+      background: var(--paper);
+    }
+
+    .face--light ::selection {
+      color: var(--paper);
+      background: var(--ink);
+    }
+
+    .face--light .face__inner {
+      display: grid;
+      align-content: start;
+      row-gap: var(--section-gap);
+    }
+
+    /* =========================================================
+       4. Portrait and seamless edge blending
+       ========================================================= */
+    .photo {
+      position: relative;
+      isolation: isolate;
+      width: var(--photo-size);
+      aspect-ratio: 4 / 5;
+      margin: 0;
+      overflow: hidden;
+      background: var(--ink);
+    }
+
+    .photo img {
+      position: absolute;
+      z-index: 1;
+      inset: 0;
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 15%;
+      filter: grayscale(1) contrast(1.05);
+    }
+
+    /* Feather all four edges into the exact background color. */
+    .photo::after {
+      position: absolute;
+      z-index: 2;
+      inset: 0;
+      content: "";
+      pointer-events: none;
+      background:
+        linear-gradient(
+          90deg,
+          var(--ink) 0%,
+          rgba(20, 21, 22, 0.72) 5%,
+          transparent 20%,
+          transparent 80%,
+          rgba(20, 21, 22, 0.72) 95%,
+          var(--ink) 100%
+        ),
+        linear-gradient(
+          180deg,
+          var(--ink) 0%,
+          transparent 12%,
+          transparent 79%,
+          rgba(20, 21, 22, 0.48) 93%,
+          var(--ink) 100%
+        );
+    }
+
+    .photo__mark {
+      display: none;
+      position: absolute;
+      z-index: 0;
+      inset: 0;
+      place-items: center;
+      color: rgba(244, 244, 242, 0.22);
+      font-size: 4rem;
+      font-weight: 200;
+    }
+
+    .photo.is-empty .photo__mark {
+      display: grid;
+    }
+
+    .photo.is-empty::after {
+      display: none;
+    }
+
+    /* =========================================================
+       5. Name and professional title
+       ========================================================= */
+    .identity {
+      min-width: 0;
+    }
+
+    .name {
+      margin: 0;
+      overflow: visible;
+      font-size: var(--name-size);
+      font-weight: 400;
+      line-height: 1.35;
+      letter-spacing: -0.035em;
+      white-space: nowrap;
+    }
+
+    .title {
+      margin: 0.2rem 0 0;
+      color: var(--on-ink-dim);
+      font-size: var(--title-size);
+      font-weight: 400;
+      line-height: 1.5;
+    }
+
+    /* =========================================================
+       6. Professional facts
+       ========================================================= */
+    .facts {
+      margin: 0;
+      border-top: 1px solid var(--ink);
+    }
+
+    .facts__row {
+      padding: var(--fact-space) 0;
+      border-bottom: 1px solid var(--rule-paper);
+    }
+
+    .facts__row--number {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .facts dt {
+      color: var(--on-paper-dim);
+      font-size: 0.8rem;
+    }
+
+    .facts dd {
+      margin: 0;
+    }
+
+    .facts__number {
+      font-size: 1.25rem;
+      font-weight: 500;
+      line-height: 1.3;
+      letter-spacing: 0.04em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .education {
+      font-size: var(--education-size);
+      line-height: 1.5;
+    }
+
+    .education span {
+      display: block;
+    }
+
+    /* =========================================================
+       7. Contact methods
+       ========================================================= */
+    .contact {
+      display: grid;
+      gap: var(--content-gap);
+    }
+
+    .call {
+      display: flex;
+      min-height: var(--call-height);
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0 0.75rem;
+      padding: 0.35rem 0.85rem;
+      color: var(--paper);
+      background: var(--ink);
+      text-decoration: none;
+      transition: background-color 150ms ease;
+    }
+
+    .call:hover {
+      background: #000;
+    }
+
+    .call:focus-visible {
+      outline-color: var(--ink);
+    }
+
+    .call__label {
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .call__number {
+      font-size: clamp(1rem, 4.7vw, 1.2rem);
+      font-weight: 500;
+      line-height: 1.25;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .message__caption {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0 0.75rem;
+      margin: 0 0 0.3rem;
+      color: var(--on-paper-dim);
+      font-size: 0.78rem;
+    }
+
+    .message__number {
+      color: var(--ink);
+      font-size: 0.9rem;
+      font-weight: 500;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .message__list {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      margin: 0;
+      padding: 0;
+      border: 1px solid var(--ink);
+      list-style: none;
+    }
+
+    .message__list li + li {
+      border-inline-start: 1px solid var(--ink);
+    }
+
+    .message__list a {
+      display: grid;
+      min-height: var(--message-height);
+      place-items: center;
+      font-size: 0.88rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: color 150ms ease, background-color 150ms ease;
+    }
+
+    .message__list a:hover {
+      color: var(--paper);
+      background: var(--ink);
+    }
+
+    .message__list a:focus-visible {
+      outline-offset: -4px;
+    }
+
+    .message__status {
+      margin: 0;
+      color: var(--on-paper-dim);
+      font-size: 0.78rem;
+    }
+
+    .message__status:not(:empty) {
+      margin-top: 0.35rem;
+    }
+
+    .save-contact {
+      justify-self: start;
+      padding: 0.1rem 0;
+      font-size: 0.88rem;
+      font-weight: 500;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.4em;
+    }
+
+    .save-contact:hover {
+      text-decoration-thickness: 2px;
+    }
+
+    /* =========================================================
+       8. Short mobile screens
+       ========================================================= */
+    @media (max-width: 61.999rem) and (max-height: 650px) {
+      :root {
+        --page-pad: 0.45rem;
+        --photo-size: min(8.75rem, 34vw, 21dvh);
+        --name-size: clamp(1rem, 4.8vw, 1.3rem);
+        --title-size: 0.76rem;
+        --education-size: 0.8rem;
+        --fact-space: 0.28rem;
+        --call-height: 2.55rem;
+        --message-height: 2.15rem;
+        --content-gap: 0.32rem;
+        --section-gap: 0.42rem;
+      }
+
+      .face--light {
+        padding-top: 0.45rem;
+        padding-bottom: max(0.45rem, env(safe-area-inset-bottom));
+      }
+    }
+
+    /* Very narrow phones: preserve the single-line name without overflow. */
+    @media (max-width: 350px) {
+      :root {
+        --photo-size: min(7.5rem, 33vw, 20dvh);
+        --name-size: 1rem;
+      }
+
+      .face--dark .face__inner {
+        column-gap: 0.55rem;
+      }
+
+      .call {
+        gap: 0 0.4rem;
+        padding-inline: 0.65rem;
+      }
+
+      .call__label {
+        font-size: 0.82rem;
+      }
+
+      .call__number {
+        font-size: 0.95rem;
+      }
+    }
+
+    /* =========================================================
+       9. Desktop layout
+       ========================================================= */
+    @media (min-width: 62rem) {
+      .page {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        grid-template-rows: minmax(100vh, 100dvh);
+        grid-template-rows: minmax(100dvh, auto);
+      }
+
+      .face {
+        align-content: center;
+      }
+
+      .face--dark,
+      .face--light {
+        padding: clamp(2rem, 6vh, 4rem) 3rem;
+      }
+
+      .face--dark .face__inner {
+        display: block;
+        max-width: 23rem;
+      }
+
+      .photo {
+        width: min(100%, 42vh);
+      }
+
+      .name {
+        margin-top: 1.6rem;
+        font-size: clamp(2.4rem, 3.1vw, 3rem);
+        line-height: 1.3;
+        letter-spacing: -0.025em;
+      }
+
+      .title {
+        margin-top: 0.25rem;
+        font-size: 1.1rem;
+      }
+
+      .face--light .face__inner {
+        max-width: 29rem;
+        row-gap: 1.65rem;
+      }
+
+      .facts__row {
+        padding: 1rem 0;
+      }
+
+      .facts dt {
+        font-size: 0.88rem;
+      }
+
+      .facts__number {
+        font-size: 1.5rem;
+      }
+
+      .education {
+        font-size: 1rem;
+      }
+
+      .contact {
+        gap: 0.85rem;
+      }
+
+      .call {
+        min-height: 4rem;
+        padding-inline: 1.4rem;
+      }
+
+      .call__label {
+        font-size: 1rem;
+      }
+
+      .call__number {
+        font-size: 1.3rem;
+      }
+
+      .message__caption {
+        margin-bottom: 0.5rem;
+        font-size: 0.88rem;
+      }
+
+      .message__number {
+        font-size: 1rem;
+      }
+
+      .message__list a {
+        min-height: 3.15rem;
+        font-size: 0.95rem;
+      }
+
+      .save-contact {
+        font-size: 0.95rem;
+      }
+    }
+
+    /* Reduce animation for users who request it. */
+    @keyframes page-enter {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .page {
+        animation: none;
+      }
+
+      .call,
+      .message__list a {
+        transition: none;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "کیانوش احمدی",
+    "jobTitle": "وکیل دادگستری",
+    "telephone": "+989121474328",
+    "url": "https://kianoosh-ahmadi.manooch.workers.dev/"
   }
-}
-
-/* صفحه‌های بلند */
-@media (min-height:760px){
-  :root{
-    --pad:1.75rem;
-    --photo:7.5rem;
-    --name:2.25rem;
-    --title:1rem;
-    --edu:1rem;
-    --row:.875rem;
-    --call:4.25rem;
-    --cell:3.5rem;
-    --split:1.5rem;
-  }
-}
-
-*,*::before,*::after{box-sizing:border-box}
-html{
-  -webkit-text-size-adjust:100%;
-  text-size-adjust:100%;
-  background:var(--ink);
-}
-
-body{
-  margin:0;
-  font-family:var(--font);
-  font-size:1rem;
-  line-height:1.7;
-  -webkit-font-smoothing:antialiased;
-}
-
-a{color:inherit}
-:focus-visible{outline:2px solid currentColor;outline-offset:3px}
-.sr-only{
-  position:absolute;
-  width:1px;
-  height:1px;
-  overflow:hidden;
-  clip-path:inset(50%);
-  white-space:nowrap;
-}
-
-/* ---------- ساختار دو رو ---------- */
-.page{
-  min-height:100dvh;
-  display:grid;
-  grid-template-rows:auto 1fr;
-  animation:arrive .6s ease-out both;
-}
-.face{display:grid;justify-items:center;align-content:start}
-.face__inner{width:100%;max-width:27rem}
-
-.face--dark{
-  padding:
-    max(var(--pad),env(safe-area-inset-top))
-    max(var(--pad-x),env(safe-area-inset-right))
-    var(--pad)
-    max(var(--pad-x),env(safe-area-inset-left));
-  background:var(--ink);
-  color:var(--paper);
-}
-.face--dark ::selection{background:var(--paper);color:var(--ink)}
-.face--dark .face__inner{
-  display:grid;
-  grid-template-columns:var(--photo) minmax(0,1fr);
-  column-gap:1rem;
-  align-items:center;
-}
-
-.face--light{
-  padding:
-    var(--pad)
-    max(var(--pad-x),env(safe-area-inset-right))
-    max(var(--pad),env(safe-area-inset-bottom))
-    max(var(--pad-x),env(safe-area-inset-left));
-  background:var(--paper);
-  color:var(--ink);
-}
-.face--light ::selection{background:var(--ink);color:var(--paper)}
-.face--light .face__inner{
-  display:grid;
-  align-content:start;
-  row-gap:var(--split);
-}
-
-/* ---------- عکس ---------- */
-.photo{
-  position:relative;
-  margin:0;
-  aspect-ratio:4/5;
-  display:grid;
-  place-items:center;
-  overflow:hidden;
-  background:var(--ink-raised);
-}
-.photo__mark{
-  font-weight:200;
-  font-size:calc(var(--photo) * .45);
-  line-height:1;
-  color:rgba(244,244,242,.14);
-}
-.photo img{
-  position:absolute;
-  inset:0;
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  object-position:50% 15%;
-  /* عکس سیاه‌وسفید نمایش داده می‌شود؛ برای عکس رنگی این خط را حذف کنید */
-  filter:grayscale(1) contrast(1.05);
-}
-
-/* ---------- نام و عنوان ---------- */
-.name{
-  margin:0;
-  font-weight:300;
-  /* اندازه از روی فضای کنار عکس حساب می‌شود تا نام در یک خط بماند */
-  font-size:min(
-    var(--name),
-    calc((min(100vw,30rem) - 2 * var(--pad-x) - var(--photo) - 1rem) / 6.6)
-  );
-  line-height:1.4;
-  white-space:nowrap;
-}
-.title{
-  margin:.1rem 0 0;
-  font-weight:400;
-  font-size:var(--title);
-  color:var(--on-ink-dim);
-}
-
-/* ---------- مشخصات ---------- */
-.facts{margin:0;border-top:1px solid var(--ink)}
-.facts__row{
-  padding:var(--row) 0;
-  border-bottom:1px solid var(--rule-paper);
-}
-.facts__row--num{
-  display:flex;
-  align-items:baseline;
-  justify-content:space-between;
-  gap:1rem;
-}
-.facts dt{font-size:.8125rem;color:var(--on-paper-dim)}
-.facts dd{margin:0}
-.facts__num{
-  font-weight:500;
-  font-size:1.375rem;
-  line-height:1.25;
-  letter-spacing:.06em;
-  font-variant-numeric:tabular-nums;
-}
-.edu{font-size:var(--edu)}
-.edu span{display:block}
-
-/* ---------- ارتباط ---------- */
-.contact{display:grid;gap:var(--gap)}
-
-.call{
-  display:flex;
-  flex-wrap:wrap;
-  align-items:center;
-  justify-content:space-between;
-  gap:0 1rem;
-  min-height:var(--call);
-  padding:.5rem 1.125rem;
-  background:var(--ink);
-  color:var(--paper);
-  text-decoration:none;
-  transition:background-color .15s;
-}
-.call:hover{background:#000}
-.call:focus-visible{outline-color:var(--ink)}
-.call__label{font-weight:500}
-.call__num{
-  font-weight:500;
-  font-size:clamp(1.0625rem,5vw,1.25rem);
-  line-height:1.2;
-  font-variant-numeric:tabular-nums;
-  white-space:nowrap;
-}
-
-.msg__cap{
-  display:flex;
-  flex-wrap:wrap;
-  align-items:baseline;
-  justify-content:space-between;
-  gap:0 1rem;
-  margin:0 0 .4rem;
-  font-size:.8125rem;
-  color:var(--on-paper-dim);
-}
-.msg__num{
-  font-weight:500;
-  font-size:.9375rem;
-  font-variant-numeric:tabular-nums;
-  color:var(--ink);
-  white-space:nowrap;
-}
-.msg__list{
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  margin:0;
-  padding:0;
-  list-style:none;
-  border:1px solid var(--ink);
-}
-.msg__list li + li{border-inline-start:1px solid var(--ink)}
-.msg__list a{
-  display:grid;
-  place-items:center;
-  min-height:var(--cell);
-  font-weight:500;
-  text-decoration:none;
-  transition:background-color .15s,color .15s;
-}
-.msg__list a:hover{background:var(--ink);color:var(--paper)}
-.msg__list a:focus-visible{outline-offset:-5px}
-.msg__status{margin:0;font-size:.8125rem;color:var(--on-paper-dim)}
-.msg__status:not(:empty){margin-top:.4rem}
-
-.save{
-  justify-self:start;
-  padding:.2rem 0;
-  font-weight:500;
-  font-size:.9375rem;
-  text-decoration-thickness:1px;
-  text-underline-offset:.45em;
-}
-.save:hover{text-decoration-thickness:2px}
-
-/* ---------- دسکتاپ: دو نیمهٔ تمام‌قد ---------- */
-@media (min-width:62rem){
-  .page{
-    min-height:100vh;
-    min-height:100dvh;
-    grid-template-rows:none;
-    grid-template-columns:1fr 1fr;
-  }
-  .face{align-content:center}
-  .face--dark,
-  .face--light{padding:clamp(2rem,6vh,4rem) 3rem}
-
-  .face--dark .face__inner{display:block;max-width:22rem}
-  .photo{width:min(100%,42vh)}
-  .photo__mark{font-size:7rem}
-  .name{
-    margin-top:1.75rem;
-    font-size:clamp(2.5rem,3.2vw,3rem);
-    line-height:1.3;
-  }
-  .title{margin-top:.2rem;font-size:1.125rem}
-
-  .face--light .face__inner{max-width:28rem;row-gap:2rem}
-  .facts__row{padding:1.25rem 0}
-  .facts dt{font-size:.875rem}
-  .facts__num{font-size:1.5rem}
-  .edu{font-size:1rem}
-  .contact{gap:1rem}
-  .call{min-height:4.25rem;padding-inline:1.5rem}
-  .call__num{font-size:1.375rem}
-  .msg__cap{margin:0 0 .6rem;font-size:.875rem}
-  .msg__num{font-size:1rem}
-  .msg__list a{min-height:3.25rem}
-  .save{font-size:1rem}
-}
-
-/* ---------- حرکت ---------- */
-@keyframes arrive{from{opacity:0}to{opacity:1}}
-@media (prefers-reduced-motion:reduce){
-  .page{animation:none}
-  .call,.msg__list a{transition:none}
-}
-</style>
-
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"Person",
-  "name":"کیانوش احمدی",
-  "jobTitle":"وکیل دادگستری",
-  "telephone":"+989121474328",
-  "url":"https://kianoosh-ahmadi.manooch.workers.dev/"
-}
-</script>
+  </script>
 </head>
 
 <body>
-<main class="page">
+  <main class="page">
+    <!-- Identity / portrait panel -->
+    <header class="face face--dark">
+      <div class="face__inner">
+        <figure class="photo" id="profile-photo">
+          <span class="photo__mark" aria-hidden="true">ک</span>
+          <!-- Keep photo.jpg in the same directory as index.html. -->
+          <img
+            src="photo.jpg"
+            alt="پرترهٔ کیانوش احمدی"
+            width="1536"
+            height="1920"
+            decoding="async"
+            fetchpriority="high"
+          >
+        </figure>
 
-  <header class="face face--dark">
-    <div class="face__inner">
-      <figure class="photo">
-        <span class="photo__mark" aria-hidden="true">ک</span>
-        <!-- فایل عکس را با نام photo.jpg کنار index.html بگذارید -->
-        <img src="photo.jpg" alt="کیانوش احمدی" decoding="async" onerror="this.remove()">
-      </figure>
-      <div>
-        <h1 class="name">کیانوش احمدی</h1>
-        <p class="title">وکیل دادگستری</p>
+        <div class="identity">
+          <h1 class="name">کیانوش احمدی</h1>
+          <p class="title">وکیل دادگستری</p>
+        </div>
       </div>
-    </div>
-  </header>
+    </header>
 
-  <div class="face face--light">
-    <div class="face__inner">
+    <!-- Professional details and contact panel -->
+    <section class="face face--light" aria-label="اطلاعات و راه‌های ارتباطی">
+      <div class="face__inner">
+        <dl class="facts">
+          <div class="facts__row facts__row--number">
+            <dt>شمارهٔ پروانه</dt>
+            <dd class="facts__number">۴۴۵۴۴</dd>
+          </div>
 
-      <dl class="facts">
-        <div class="facts__row facts__row--num">
-          <dt>شمارهٔ پروانه</dt>
-          <dd class="facts__num">۴۴۵۴۴</dd>
-        </div>
-        <div class="facts__row">
-          <dt class="sr-only">تحصیلات</dt>
-          <dd class="edu">
-            <span>دانش‌آموختهٔ حقوق</span>
-            <span>دانشجوی کارشناسی ارشد تجارت بین‌الملل</span>
-          </dd>
-        </div>
-      </dl>
+          <div class="facts__row">
+            <dt class="sr-only">تحصیلات</dt>
+            <dd class="education">
+              <span>دانش‌آموختهٔ حقوق</span>
+              <span>دانشجوی کارشناسی ارشد تجارت بین‌الملل</span>
+            </dd>
+          </div>
+        </dl>
 
-      <section class="contact" aria-label="راه‌های ارتباطی">
-        <a class="call" href="tel:+989121474328">
-          <span class="call__label">تماس تلفنی</span>
-          <span class="call__num" dir="ltr">۰۹۱۲ ۱۴۷ ۴۳۲۸</span>
-        </a>
+        <section class="contact" aria-label="راه‌های ارتباطی">
+          <a class="call" href="tel:+989121474328">
+            <span class="call__label">تماس تلفنی</span>
+            <span class="call__number" dir="ltr">۰۹۱۲ ۱۴۷ ۴۳۲۸</span>
+          </a>
 
-        <div>
-          <p class="msg__cap">
-            <span>پیام در پیام‌رسان‌ها</span>
-            <span class="msg__num" dir="ltr">۰۹۳۹ ۵۴۴ ۴۳۷۷</span>
-          </p>
-          <ul class="msg__list">
-            <li><a href="https://t.me/+989395444377" target="_blank" rel="noopener noreferrer">تلگرام</a></li>
-            <li><a href="https://wa.me/989395444377" target="_blank" rel="noopener noreferrer">واتساپ</a></li>
-            <!-- شناسهٔ حساب بله را بدون @ در data-bale-id بنویسید تا دکمه مستقیم گفت‌وگو را باز کند -->
-            <li><a id="bale" href="https://ble.ir/" target="_blank" rel="noopener noreferrer" data-bale-id="" data-number="09395444377">بله</a></li>
-          </ul>
-          <p class="msg__status" id="msg-status" role="status" aria-live="polite"></p>
-        </div>
+          <div class="message">
+            <p class="message__caption">
+              <span>پیام در پیام‌رسان‌ها</span>
+              <span class="message__number" dir="ltr">۰۹۳۹ ۵۴۴ ۴۳۷۷</span>
+            </p>
 
-        <a class="save" href="kianoosh-ahmadi.vcf">ذخیره در مخاطبان</a>
-      </section>
+            <ul class="message__list">
+              <li>
+                <a href="https://t.me/+989395444377" target="_blank" rel="noopener noreferrer">تلگرام</a>
+              </li>
+              <li>
+                <a href="https://wa.me/989395444377" target="_blank" rel="noopener noreferrer">واتساپ</a>
+              </li>
+              <li>
+                <!-- Add the Bale username (without @) to data-bale-id for a direct chat link. -->
+                <a
+                  id="bale"
+                  href="https://ble.ir/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-bale-id=""
+                  data-number="09395444377"
+                >بله</a>
+              </li>
+            </ul>
 
-    </div>
-  </div>
+            <p class="message__status" id="message-status" role="status" aria-live="polite"></p>
+          </div>
 
-</main>
+          <a class="save-contact" href="kianoosh-ahmadi.vcf">ذخیره در مخاطبان</a>
+        </section>
+      </div>
+    </section>
+  </main>
 
-<script>
-(function () {
-  var bale = document.getElementById('bale');
-  var status = document.getElementById('msg-status');
-  if (!bale || !status) return;
+  <script>
+    (function () {
+      "use strict";
 
-  var id = (bale.getAttribute('data-bale-id') || '').trim().replace(/^@/, '');
+      /* Show a graceful placeholder if photo.jpg is unavailable. */
+      var photo = document.getElementById("profile-photo");
+      var photoImage = photo ? photo.querySelector("img") : null;
 
-  // با شناسه: لینک مستقیم گفت‌وگو
-  if (id) {
-    bale.href = 'https://ble.ir/' + encodeURIComponent(id);
-    return;
-  }
+      if (photo && photoImage) {
+        photoImage.addEventListener("error", function () {
+          photo.classList.add("is-empty");
+          photoImage.remove();
+        }, { once: true });
+      }
 
-  // بدون شناسه: شماره کپی می‌شود و راهنما همین‌جا نمایش داده می‌شود
-  bale.removeAttribute('target');
-  bale.addEventListener('click', function (event) {
-    event.preventDefault();
-    var copied = function () {
-      status.textContent = 'شماره کپی شد. در بله، آن را در جست‌وجو وارد کنید.';
-    };
-    var notCopied = function () {
-      status.textContent = 'در بله، شمارهٔ ۰۹۳۹۵۴۴۴۳۷۷ را جست‌وجو کنید.';
-    };
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(bale.getAttribute('data-number')).then(copied, notCopied);
-    } else {
-      notCopied();
-    }
-  });
-})();
-</script>
+      /* Bale: open a direct username link when configured;
+         otherwise copy the public contact number with a readable fallback. */
+      var bale = document.getElementById("bale");
+      var status = document.getElementById("message-status");
+
+      if (!bale || !status) return;
+
+      var baleId = (bale.getAttribute("data-bale-id") || "")
+        .trim()
+        .replace(/^@/, "");
+
+      if (baleId) {
+        bale.href = "https://ble.ir/" + encodeURIComponent(baleId);
+        return;
+      }
+
+      bale.removeAttribute("target");
+
+      bale.addEventListener("click", function (event) {
+        event.preventDefault();
+
+        var number = bale.getAttribute("data-number") || "09395444377";
+        var copySucceeded = function () {
+          status.textContent = "شماره کپی شد. در بله، آن را در جست‌وجو وارد کنید.";
+        };
+        var copyFailed = function () {
+          status.textContent = "در بله، شمارهٔ ۰۹۳۹۵۴۴۴۳۷۷ را جست‌وجو کنید.";
+        };
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(number).then(copySucceeded).catch(copyFailed);
+        } else {
+          copyFailed();
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
